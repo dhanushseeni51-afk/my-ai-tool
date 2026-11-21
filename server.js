@@ -41,7 +41,7 @@ app.post("/api/chat", async (req, res) => {
   } catch (err) {
     console.error(err);
     if (!res.headersSent) res.status(500);
-    res.end("Something went wrong.");
+        res.end("Error: " + (err.status || "") + " " + err.message);
   }
 });
 
