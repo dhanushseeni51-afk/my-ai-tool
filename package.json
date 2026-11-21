@@ -1,0 +1,14 @@
+{
+  "name": "my-ai-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0"
+  }
+}
