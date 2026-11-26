@@ -7,7 +7,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "latest",
+    "@google/genai": "latest",
     "express": "^4.21.0",
     "express-rate-limit": "^7.4.0"
   }
